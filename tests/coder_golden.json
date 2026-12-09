@@ -1,0 +1,18 @@
+{
+  "constant": {
+    "sha256": "8658dd36dfd772e14e5795203454747c817676e8a0dec1b17e4ef7d887c2e575",
+    "bytes": 464
+  },
+  "signed": {
+    "sha256": "fdd37e568d0b6ce5e13048a02a870aa946606d6302c285251b64d3506dc677e9",
+    "bytes": 591
+  },
+  "escape_raw": {
+    "sha256": "328b8e483c97226d80d84dc3afe7bd301acad9f21d7a5fc7eff54d56dc0dbdf6",
+    "bytes": 651
+  },
+  "raw64": {
+    "sha256": "8c7369226646336821613da6b40f25857b6e42c4cc5e29eb346743e0f989f8a4",
+    "bytes": 658
+  }
+}
